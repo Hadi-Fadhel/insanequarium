@@ -1,0 +1,88 @@
+<html>
+    <head>
+        <title>Insanequarium</title>
+        <script src="scripts.js"></script>
+        <link rel="stylesheet" href="styles.css">
+        <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        
+    </head>
+    <body class="h">
+      <div id="auth-container">
+           <div id="auth-box">
+            <h2>Register Your Details</h2>
+            <input id="firstName" placeholder="Enter Your First Name ">
+            <div id="firstNameError" class="error"></div>
+            <input id="lastName" placeholder=" Enter Your Last Name">
+            <div id="lastNameError" class="error"></div>
+            <input id="mobile" placeholder="Enter Your Mobile No.">
+            <div id="mobileError" class="error"></div>
+            <input id="email" type="email" placeholder="E-mail">
+            <div id="emailError" class="error"></div>
+            <button class="btn btn-primary w-75 mt-2" onclick="submitForm()">Register</button>
+            
+            <div id="formMessage" class="success"></div>
+            <button class="btn btn-secondary w-75 mt-2" onclick="cancelLogin()">Cancel</button>
+           </div>
+           </div>
+
+           <div id="homepage">
+            
+           
+            <div id="headingh">
+                
+                <a href="index.html"><img src="images/Insaniquarium_logo.png"></a>
+                <a href="fish-environment.html"><p>Environment</p></a>
+                <a href="species.html"><p>Species</p></a>
+                <a href="benefits.html"><p>Benefits</p></a>
+                <a href="making-of.html"><p>Making of</p></a>
+                <a href="our-story.html"><p>Our Story</p></a>
+                <div id="userName"></div>
+                <button id="logoutBtn"class="btn btn-danger btn-sm position-absolute" style="right: 20px;top:15px;display:none"onclick="logout()">Logout</button>
+                <button id="loginBtn"
+                class="btn btn-success btn-sm position-absolute"
+                style="right:20px;top:15px;"
+                onclick="showLogin()">Register</button>
+            </div>
+        
+        <div id="view">
+            <h1>Welcome To Insanequarium</h1>
+           <h3>The website's goal is to educate visitors about sea creatures .Users can learn The habitats of different fish, their characteristics and the benefits they bring to the ecosystem.The website also provides easy to understand sections on enviromental care and interesting facts about  marine life, making it a fun and informative resource for anyone curious about the underwater world.    </h3>
+        </div>
+         <div id="sub-topics">
+            <br><br>
+            <div id="sub1" alt="Enviornment">
+                
+                <a href="fish-environment.html"><img src="images/enviornment.webp" ></a>
+            </div>
+            <div id="sub2">
+            <a href="species.html"><img src="images/types.webp"></a>
+            </div>
+            <div id="sub3">
+                <a href="benefits.html"><img src="images/nemo.webp"></a>
+            </div>
+        
+            </div>
+            <div id="text">
+            <table>
+                <tr>
+                    <td>
+                     <a href="#">Environment</a>
+                    </td>
+                    <td>
+                    <a href="#">Species</a>
+                    </td>
+                    <td>
+                     <a href="#">Benefits</a>
+                    </td>
+                </tr>
+            </table>
+            </div>
+            
+            
+            
+            
+         </div>
+       
+    </body>
+</html>

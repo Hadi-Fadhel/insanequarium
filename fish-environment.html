@@ -1,0 +1,72 @@
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script>
+<link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<title>Fish Environment</title>
+
+</head>
+<body class="e">
+                        <div id="headingh">
+                
+                <a href="index.html"><img src="images/Insaniquarium_logo.png"></a>
+                <a href="fish-environment.html"><p>Environment</p></a>
+                <a href="species.html"><p>Species</p></a>
+                <a href="benefits.html"><p>Benefits</p></a>
+                <a href="making-of.html"><p>Making of</p></a>
+                <a href="our-story.html"><p>Our Story</p></a>
+                <div id="userName"></div>
+                <button id="logoutBtn"class="btn btn-danger btn-sm position-absolute" style="right: 20px;top:15px;display:none"onclick="logout()">Logout</button>
+                <button id="loginBtn"
+                class="btn btn-success btn-sm position-absolute"
+                style="right:20px;top:15px;"
+                onclick="showLogin()">Register</button>
+            </div>
+                        <div id="auth-container">
+                <div id="auth-box">
+                <h2>Register Your Details</h2>
+                <input id="firstName" placeholder="Enter Your First Name ">
+                <div id="firstNameError" class="error"></div>
+                <input id="lastName" placeholder=" Enter Your Last Name">
+                <div id="lastNameError" class="error"></div>
+                <input id="mobile" placeholder="Enter Your Mobile No.">
+                <div id="mobileError" class="error"></div>
+                <input id="email" type="email" placeholder="E-mail">
+                <div id="emailError" class="error"></div>
+                <button class="btn btn-primary w-75 mt-2" onclick="submitForm()">Register</button>
+
+                <div id="formMessage" class="success"></div>
+                <button class="btn btn-secondary w-75 mt-2" onclick="cancelLogin()">Cancel</button>
+                </div>
+            </div>
+
+    <div>
+<br><br><br><br>
+    <div class="body2">
+        <div>
+        <ul class="image-list"><p class="e">CLICK IMAGES</p>
+            <li><img id="sweetwater-img" src="images/sweetwater.jpg" alt="sweetwater" onclick="toggleText('sweetwater-text')"></li>
+            <li><img id="saltwater-img" src="images/envirment3.jpg" height=175px width=287px alt="saltwater" onclick="toggleText('saltwater-text')"> </li>
+            <li><img id="deep-sea" src="images/deepsea.jpg" height=175px width=287px alt="deep-sea" onclick="toggleText('deepsea-text')"></li>
+        </ul>
+    </div>
+    <div class="container2">
+        <center><h1 id="title">Fish Environment</h1></center>
+         <br><br>
+        <div id="sweetwater-text" class="text-sectione">
+        <p class="e"><i><b class="e">Sweet Waster (Freshwater):</b></i> <br> Freshwater habitats such as rivers, lakes, streams and wetlands provide essential living space for fish species that cannot tolerate salty seas.<br> These ecosystems offer varied features like flowing currents, shallow pools, underwater vegetation, and shaded banks, giving fish places to feed, reproduce and hide. </p>
+    <br><br><br><br></div>
+    <div id="saltwater-text" class="text-sectione">
+    <p class="e"><i><b class="e">Salt Water (Marine / Coastal):</b></i><br>Salt water Habitats, including oceans, seas, bays and inlets, are home to over half of the world's fish species.<br>Salt water fish can live in the depths of the ocean or just inches uder the water's surface.<br>Knowing where a particular species of saltwater fish can be found is key to having a successful fishing experience</p>
+    <br><br><br><br></div>
+    <div id="deepsea-text" class="text-sectione">
+    <p class="e"><i><b class="e">Deep Sea:</b></i><br>Deep Sea fish are fish that live in the darkness below the sunlit surface waters, that is below the epipelagic or photic zone of the sea.<br> The lanternfish is, by far, the most common deep-sea fish. other deep-sea fishes include the flashlight fish, cookiecutter shark, bristlemouths , anglerfish, viperfish, and some species of eelpout.<br> Only about 2% of known marine species inhabit the pelagic environment. This means that they live in the water column as opposed to benthic organisms that live in or on the sea floor</p>
+</div>
+    </div>
+    <img class="side-image" src="images/envirment4.jpg" alt="Deep Sea">
+    </div>
+</body>
+</html>

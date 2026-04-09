@@ -1,0 +1,109 @@
+<html>
+
+<head>
+    <title>Our Story</title>
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body class="o">
+    <div id="headingh">
+
+        <a href="index.html"><img src="images/Insaniquarium_logo.png"></a>
+        <a href="fish-environment.html">
+            <p>Environment</p>
+        </a>
+        <a href="species.html">
+            <p>Species</p>
+        </a>
+        <a href="benefits.html">
+            <p>Benefits</p>
+        </a>
+        <a href="making-of.html">
+            <p>Making of</p>
+        </a>
+        <a href="our-story.html">
+            <p>Our Story</p>
+        </a>
+        <div id="userName"></div>
+        <button id="logoutBtn" class="btn btn-danger btn-sm position-absolute" style="right: 20px;top:15px;display:none"
+            onclick="logout()">Logout</button>
+        <button id="loginBtn" class="btn btn-success btn-sm position-absolute" style="right:20px;top:15px;"
+            onclick="showLogin()">Register</button>
+    </div>
+
+    <div id="auth-container">
+        <div id="auth-box">
+            <h2>Register Your Details</h2>
+            <input id="firstName" placeholder="Enter Your First Name ">
+            <div id="firstNameError" class="error"></div>
+            <input id="lastName" placeholder=" Enter Your Last Name">
+            <div id="lastNameError" class="error"></div>
+            <input id="mobile" placeholder="Enter Your Mobile No.">
+            <div id="mobileError" class="error"></div>
+            <input id="email" type="email" placeholder="E-mail">
+            <div id="emailError" class="error"></div>
+            <button class="btn btn-primary w-75 mt-2" onclick="submitForm()">Register</button>
+
+            <div id="formMessage" class="success"></div>
+            <button class="btn btn-secondary w-75 mt-2" onclick="cancelLogin()">Cancel</button>
+        </div>
+    </div>
+
+    <div id="ocontent">
+        <center>
+            <h1>Our Story</h1>
+        </center>
+        <center>
+            <p>The website name is taken from the videogame 'insaniquarium' just with the i replaced with an e and from
+                there came the idea of an educational website about fish. First we drew mockups in paint with the
+                general structure for the 4 pages and later went on with each member working on an indiviual page.
+                <br><br>Hadi was in charge of the homepage and header. The page had 3 images for each subpage which
+                links to it. Hadi was also in charge of making the heading and login script which would be later placed
+                into each page. The logo at first was stuck on the left due to our inability to move it no matter what
+                we did, in hindsight it was a good stylistic choice as it also acts as a link to the homepage. Hadi also
+                made the javascript file with the login function (which took the longest out of anything in this
+                project), it took some work to make sure login and logout worked on all pages.<br><br>Abdulrahman had
+                the environment page. It has a simple design of images on the left and right with text in the middle,
+                though he had the idea of hiding text until you click on the images. Green borders were later added on
+                the clickable images as well as some hint text to make it more obvious. Though the addition of bootstrap
+                messed up the layout of this page due to the defaults it enforces on certain classes, This was a
+                reacurring theme throught all pages with bootstrap going from changing the text colors to completely
+                ruining the layout of a page. <br><br>Ali Abdullah took the species page. It listed 3 categories of
+                "fish" with 4 species each. Each type had an image with the name below it and hovering over the image
+                displayed information about the species. This worked great though bootstrap misaligned the text box and
+                properly fixing it took more time than I would like to admit. <br><br> I (Ali Isa) was behind the
+                Benefits, Mockup and Our Story page, the css and js files as well as compiling all the work and making
+                sure the heading and registration worked on all pages. Benefits was the simplest desing wise with text
+                to the left and images on the right though making it organized proved more difficult than I first
+                anticipated. Thanfully adding the heading to all pages was simple but the impact of adding bootstrap is
+                something we had to suffer through a lot. at first the logout button effect was not permanent and you
+                would get back to being logged in when refreshing or switching pages even after choosing to logout
+                though that was fixed with a single line of code. The css file suffered from class/id name overlaps and
+                I also tried to minimize in-line css and moving it all to the css file. I also tried to deal with
+                redundancy but with a project as big as this some slipped through the cracks.<br><br>Working on this
+                website taught us how complex building websites can really be and it made us admire the work of others a
+                lot more. It taught us about the importance of naming in coding and about consistency. It taught us
+                about group work and splitting tasks and sharing information. If we were to start the website from
+                scratch again we would go about it a lot more efficiently, avoiding our past mistakes.</p>
+            <p>Credits: Text References:<a href="https://www.seashepherdglobal.org">Sea Shephered</a>, <a
+                    href="https://norrik.com/saltwater-fish-habitat/">norrik</a>, <a
+                    href="https://www.nationalgeographic.com/animals/fish/facts/freshwater-fish ">National
+                    Geographic</a>, <a href="https://en.wikipedia.org/wiki/Deep-sea_fish ">Wikipedia</a>. All images
+                taken from google</p>
+        </center>
+
+        <center>
+            <footer>
+                <p>Contacts: <a href="mailto:202402220@student.polytechnic.bh">Hadi Fadhel</a> - <a
+                        href="mailto:202400266@student.polytechnic.bh">Abdulrahman Mohammed</a> - <a
+                        href="mailto:202407531@student.polytechnic.bh">Ali Abdullah</a> - <a
+                        href="mailto:202402587@student.polytechnic.bh">Ali Isa</a></p>
+            </footer>
+        </center>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<html>
+    <head><title>Fish Benefits</title> <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script></head>
+            <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <body class="b">
+
+                <div id="headingh">
+                
+                    <a href="index.html"><img src="images/Insaniquarium_logo.png"></a>
+                    <a href="fish-environment.html"><p>Environment</p></a>
+                    <a href="species.html"><p>Species</p></a>
+                    <a href="benefits.html"><p>Benefits</p></a>
+                    <a href="making-of.html"><p>Making of</p></a>
+                <a href="our-story.html"><p>Our Story</p></a>
+                    <div id="userName"></div>
+                    <button id="logoutBtn"class="btn btn-danger btn-sm position-absolute" style="right: 20px;top:15px;display:none"onclick="logout()">Logout</button>
+                    <button id="loginBtn"
+                    class="btn btn-success btn-sm position-absolute"
+                    style="right:20px;top:15px;"
+                    onclick="showLogin()">Register</button>
+                </div>
+             
+            <div id="auth-container">
+                <div id="auth-box">
+                <h2>Register Your Details</h2>
+                <input id="firstName" placeholder="Enter Your First Name ">
+                <div id="firstNameError" class="error"></div>
+                <input id="lastName" placeholder=" Enter Your Last Name">
+                <div id="lastNameError" class="error"></div>
+                <input id="mobile" placeholder="Enter Your Mobile No.">
+                <div id="mobileError" class="error"></div>
+                <input id="email" type="email" placeholder="E-mail">
+                <div id="emailError" class="error"></div>
+                <button class="btn btn-primary w-75 mt-2" onclick="submitForm()">Register</button>
+
+                <div id="formMessage" class="success"></div>
+                <button class="btn btn-secondary w-75 mt-2" onclick="cancelLogin()">Cancel</button>
+                </div>
+            </div>
+
+            </div>
+        <div class="center"><h1 id="title">Fish Benefits for the Environment</h1></div>
+
+        <div class="content-container">
+            <div class="text-content">
+
+                <div class="text-section">
+                <p><b>Eating and being Eaten:</b> Fish are an essential part of the marine food web. Keeping the population of their prey<br> in check and giving sustenance to their predators.</p>
+                </div>
+            
+                <div class="text-section">
+                <p><b>Spreading Nutrients:</b> When fish lay waste it gets broken down by microorganisms, a process that helps to recycle<br> nutrients and make them avaliable to phytoplanktons and algae which are responsible for carbon fixation</p>
+                </div>
+
+                <div class="text-section">
+                <p><b>Habitat Creation:</b> some fish species build and maintain habitats for other marine organisms, like how parrotfish help maintain<br> coral reefs by grazing on algae, preventing it from overgrowing and smothering the corals.</p>
+                </div>
+
+                <div class="text-section">
+                <p><b>Carbon Sequensation:</b> When fish bodies sink to the ocean floor they help to remove carbon dioxide from the atmosphere.<br> Fish also excrete calcium carbonate, which dissolves in seawater leads to the storage of carbon in the form of dissolved inorganic carbon</p>
+                </div>
+
+                <div class="text-section">
+                <p><b>Biodiversity:</b> There are approximately 34,000 known species of fish, This biodiversity is vital to the overall health of the ocean,<br> as it contributes to ecosystem stability and resilience.</p>
+                </div>
+
+            </div>
+
+            <div class="img-sidebar">
+                <img src="images/algae.jpg">
+                <img src="images/parrotfish.jpg">
+                <img src="images/fish_school.png">
+            </div>
+        </div>  
+    </body>
+</html>

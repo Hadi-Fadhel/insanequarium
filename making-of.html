@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <title>Making of Insanequarium</title>
+        <script src="scripts.js"></script>
+        <link rel="stylesheet" href="styles.css">
+        <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body class="m">
+        <div id="headingh">
+                
+                    <a href="index.html"><img src="images/Insaniquarium_logo.png"></a>
+                    <a href="fish-environment.html"><p>Environment</p></a>
+                    <a href="species.html"><p>Species</p></a>
+                    <a href="benefits.html"><p>Benefits</p></a>
+                    <a href="making-of.html"><p>Making of</p></a>
+                <a href="our-story.html"><p>Our Story</p></a>
+                    <div id="userName"></div>
+                    <button id="logoutBtn"class="btn btn-danger btn-sm position-absolute" style="right: 20px;top:15px;display:none"onclick="logout()">Logout</button>
+                    <button id="loginBtn"
+                    class="btn btn-success btn-sm position-absolute"
+                    style="right:20px;top:15px;"
+                    onclick="showLogin()">Register</button>
+                </div>
+             
+            <div id="auth-container">
+                <div id="auth-box">
+                <h2>Register Your Details</h2>
+                <input id="firstName" placeholder="Enter Your First Name ">
+                <div id="firstNameError" class="error"></div>
+                <input id="lastName" placeholder=" Enter Your Last Name">
+                <div id="lastNameError" class="error"></div>
+                <input id="mobile" placeholder="Enter Your Mobile No.">
+                <div id="mobileError" class="error"></div>
+                <input id="email" type="email" placeholder="E-mail">
+                <div id="emailError" class="error"></div>
+                <button class="btn btn-primary w-75 mt-2" onclick="submitForm()">Register</button>
+
+                <div id="formMessage" class="success"></div>
+                <button class="btn btn-secondary w-75 mt-2" onclick="cancelLogin()">Cancel</button>
+                </div>
+            </div>
+            
+           <div id="mcontent">
+                 <center><h1>Making of Insanequarium</h1></center>
+                <img src="images/home page mockup.png">
+                <p>The site background was going to be underwater so the mockup backgrounds are all blue. The registration button remained green and became a part of a heading the entire website shares, the heading was colored dark blue to contrast the mostly light blue of the site background. The idea of the homepage was that each subpage would have an image representing it and clicking it would send you to the respective page, alternatively the user can click the links in the heading in any page and the logo links to the home page. (each page was originally meant to have an easter egg in the corner but everyone sort of forgot about it so it never came to be)</p>
+                <img src="images/sub page 1 mockup.png">
+                <p>Fish Environments was meant to have images on the left and right with text in the middle. later the idea of clicking the images to reveal text came up. It was a little unintuitive so we added text literally saying "CLICK IMAGES" and changed the border color of the clickable images.</p>
+                <img src="images/sub page 2 mockup.png">
+                <p>There are far too many fish species out there so presenting that information would have been a little complex. Instead we thought that it would be funny if we only included types of fish that the average person wouldn't think of when they imagine "fish". The information in this page is presented by hovering over the images, which replaces them with a text box. The page also ended up with 3 more images than planned</p>
+                <img src="images/sub page 3 mockup.png">
+                <p>The Benefits page simply has text to the left and images to the right. Each image has a cyan border to help them stand out. The text color was chosen as a reference to oysters and because it is easy on the eyes</p>
+            </div>
+    </body>
+</html>

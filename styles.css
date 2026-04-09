@@ -1,0 +1,84 @@
+html{font-family:arial; color:#E6D8AD; text-shadow: 2px 2px 3px black}
+/*Home*/
+body.h{background:url(images/site_background.jpg) no-repeat;background-size:cover; margin: 0; padding: 0;}
+.error{color:red;margin-top:4px;}
+.success{color:green;margin-top:10px;}
+#auth-box{width:350px;;padding:20px;border-radius:10px;text-align: center; background-color: rgba(0,0,0,0.5);color:white}
+#auth-box input{width:90%;padding:8px;margin:8px 0;border: 5px; border:none}
+#auth-container{display:none;position:fixed; top:0;left:0;width:100%;height: 100%;background-color: rgba(0,0,0,0.5);justify-content: center; align-items: center; z-index:100;}
+#auth-box input{width:90%;padding:8px;margin:8px 0; border-radius:5px;border:none}
+#userName{position: absolute;right:100px; top:20px;color:aqua;font-size:20px;font-weight: bold;}
+#logoutBtn{position:absolute;right:20px;top:15px;padding:8px 15px; background-color: red; color:white;border:none;border-radius: 5px;font-weight: bold;}
+#headingh{background-color: #004f8c; width: 100%; display: block;}
+#headingh p{display: inline; padding:20px;font-family: arial; font-size: 20px; color: aqua; text-align: center;}
+#headingh a {text-decoration: none;}
+#view{text-align: center; color:#E6D8AD}
+#view h3 {text-align:justify;  margin:20px 0 20px 20%;font-size: 18px; width: 60%;  }
+#sub-topics{display:block; margin-left:auto ; margin-right:auto; width: 80%; text-align: justify; }
+#sub1 img{height:400px ; width: 30%; float:left; padding:0px; border: 3px solid; border-radius: 1px ;}
+#sub2 img{height:400px ; width: 30%; float:left; padding:0px; border: 3px solid; border-radius: 1px ;}
+#sub3 img{height:400px ; width: 30%; float:left; padding:0px; border: 3px solid; border-radius: 1px ;}
+#text{clear: both; ;}
+#text td{color:aqua; font-size: 36px; }
+#text table{width: 80%;  text-align: center;padding: 50px ;margin:50px}
+#text a{color: aqua; text-decoration: none;}
+/*Environment*/
+body.e{background:url(images/site_background.jpg) no-repeat;background-size:cover;}
+p.e{color:E6D8AD; font-size: 18px; line-height: 1.5; margin-bottom: 20px;}
+b.e{color:B8A87D}
+.body2{margin:0; display: flex; justify-content: left; margin: 0;}
+.container2{justify-content: center; max-width: 55%; width: 90%; padding: 20px; margin: 40px 0; float: center; margin-top: -70px; margin-left: 100px;}
+.imgr1{float: left; border: 3px solid cyan;}
+.image-list{list-style: none; padding: 0; margin: 0; margin-left: 20px; margin-top: 20px; margin-right: -60px; display: block; gap: 20px; justify-content: center;}
+.image-list li {margin-bottom: 20px;}
+.image-list li img {border: 2px solid lime;border-radius: 5px;  width: 200px;height: 175px;object-fit: cover;width: 350px;height: 200px;cursor: pointer;}
+.side-image{width: 500px; height: 200px; object-fit: cover; border: 3px solid cyan; border-radius: 5px; margin-top: 200px; margin-right: 20px;}
+.text-sectione{display: none;}
+#heading{background-color: #004f8c; width: 100%; max-height: 50px; display: flex; flex-direction: row;align-items: center; justify-content: space-between; padding: 10px;box-sizing: border-box;}
+#title{font-weight:bold; color:#E6D8AD}
+#imgr{float:left; border:3px solid cyan}
+#imgr{float: right; float:center; border: 3px solid cyan;}
+#logo{display: block; margin-left: auto; margin-right: auto; width: 30%;}
+#heading img{ max-width: 100px; height: auto; color: white; text-decoration: none;}
+#heading a, #heading p,#heading button{margin: 0 10px; color: white; text-decoration: none;}
+#heading button{background-color: darkblue; border: none; padding: 5px 10px; color: blanchedalmond; cursor: pointer;}        
+/*Species*/
+.hoverbox * {box-sizing:content-box !important;}
+body.s{background-image:url(images/site_background.jpg) ;background-size: cover;margin: 0%;padding: 0%;font-family: Arial, Helvetica, sans-serif;}
+h1.s{display:block;margin-left:auto ; margin-right:auto ; width:14% ;text-align: center; color:#E6D8AD}    
+img.s{border: solid cyan;}
+p.titl{font-size: x-large; padding: 0;width: 20%; float: left; color:#E6D8AD}
+p.textcenter{text-align:center; color:#E6D8AD}
+.hoverbox{position: relative; display: inline-block; margin:0; padding:0}
+.hoverbox img{display: block; margin:0; padding:0;}
+.hovertext{text-shadow:none;font-size:14px; position: absolute; top: 0; left: 0; width: 100%; height: 78%; background: aqua; color:black; display: flex; justify-content: center; align-items: center; text-align: center; opacity: 0; transition: opacity 0.3s; padding: 5px; font-family: Arial, Helvetica, sans-serif; margin:0; box-sizing:border-box; border: 1px solid #ccc; overflow:hidden}
+.hoverbox:hover 
+.hovertext {opacity: 1;}
+#midd{padding:0%; width: 100%; margin: 0%; float: left; height: auto;}        
+#commondolphin{float: left; padding: 20px;}
+#bottlenosedolphin{float: left; padding: 20px;}
+#gangesriverdolphin{float: left;padding: 20px;}
+#boonetheadshark{float: left; padding: 20px;}    
+#whaleshark{float: left; padding: 20px;}
+#spotteddolphin{float: left; padding: 20px}
+#tigershark{float: left; padding: 20px;}
+#goblinshark{float: left; padding: 20px;}
+#killerwhale{float: left; padding: 20px;}
+#spermwhale{float: left; padding: 20px; }
+#graywhale{float: left; padding: 20px;}
+#pilotwhale{float: left; padding: 20px;}
+/*Benefits*/
+body.b{background:url(images/site_background.jpg) no-repeat; background-size:cover; font-family:Arial;}
+.content-container{position:relative;  margin-left:10px; margin-right:10px}
+.text-content{color:E6D8AD; font-size:20px; line-height:1.5; margin-right:320px}
+.img-sidebar{position:absolute; right:0; top:0; width:300px; display:flex; flex-direction:column; gap:20px}
+.img-sidebar img{border:3px solid cyan; width:100%; height:auto; display:block}
+.center{text-align:center; margin:20px 0}
+.text-section{margin-bottom:30px;}
+/*Making of*/
+body.m{background:url(images/site_background.jpg) no-repeat; background-size:cover; font-family:Arial; color:#E6D8AD}
+#mcontent{float:left; margin-left:10px; margin-right:10px}
+#mcontent img{width:600px; height:250px;}
+/*Our Story*/
+body.o{background:url(images/site_background.jpg) no-repeat; background-size:cover; font-family:Arial; color:#E6D8AD}
+#ocontent a{color:cyan; margin-left:10px; margin-right:10px}
